@@ -41,7 +41,7 @@ title: ku-
 ## インターンシップ
 - [タイムインターメディア](https://www.timedia.co.jp) (2024/08, 2週間)
     - Ruby on Railsを用いたWebアプリケーション開発
-- [ヒラソル・エナジー](https://j-ems.co.jp) (2025/12 ~, 継続中)
+- [ヒラソル・エナジー](https://j-ems.co.jp) (2025/12 ~ 2026/12, 1年間)
     - いろいろ
 - LINEヤフー (2026/08 ~ 2026/09, 4週間)
     - Hadoop/Spark×Kubernetesによる大規模バッチ処理基盤のシステム開発・改善
